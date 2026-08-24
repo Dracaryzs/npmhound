@@ -52,7 +52,7 @@ quietly depends on.
 There is nothing to install.
 
 ```bash
-git clone https://github.com/<your-username>/npmhound.git
+git clone https://github.com/Dracaryzs/npmhound.git
 cd npmhound
 python3 npmhound.py
 ```
