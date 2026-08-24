@@ -1,0 +1,6 @@
+_pycache_/
+*.pyc
+.npmhound-cache/
+npm-opengraph.json
+npm-opengraph-github-bridge.json
+.DS_Store
