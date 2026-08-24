@@ -1,0 +1,5 @@
+{
+  "query": "MATCH p = (m:npm_Maintainer)-[:npm_CanPublishTo]->(:npm_Package)\n          -[:npm_DependencyOf*2..3]->(:npm_Package)\nWHERE m.package_count = 1\nRETURN p\nLIMIT 200",
+  "name": "npm - Single-package maintainers with deep reach",
+  "description": "Maintainer accounts holding publish rights over exactly one package, where that package has dependents two or more levels deep. Reach is not proportional to package count - these accounts are easy to overlook precisely because they look small."
+}

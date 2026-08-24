@@ -1,0 +1,13 @@
+name: npm - GitHub identity to npm publish rights (bridge)
+guid: 4106103f-6aee-4270-9356-bae801c33cd6
+prebuilt: false
+platforms:
+- npm
+category: npm Supply Chain
+description: "Chains a GitHub user through the heuristic identity bridge to the npm packages they can publish. Requires GitHub data collected via GitHound or openhound-github. NOTE: this bridge is unverified - see the npmHound README."
+query: |-
+  MATCH p = (:GH_User)-[:npm_SameIdentityAs]->(:npm_Maintainer)
+            -[:npm_CanPublishTo]->(:npm_Package)
+  RETURN p
+  LIMIT 100
+revision: 1

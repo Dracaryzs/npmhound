@@ -1,0 +1,5 @@
+{
+  "query": "MATCH p = (:npm_Maintainer)-[:npm_CanPublishTo]->(:npm_Package)\nRETURN p\nLIMIT 100",
+  "name": "npm - All maintainers and the packages they can publish",
+  "description": "Overview of every collected npm maintainer account and the packages it holds publish rights over. Use this to confirm a successful ingest and to get a feel for the shape of the graph."
+}

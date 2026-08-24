@@ -1,0 +1,13 @@
+name: npm - Zero-dependency packages with downstream dependents
+guid: 392fd22b-c2bf-4032-b125-8275e7dc415a
+prebuilt: false
+platforms:
+- npm
+category: npm Supply Chain
+description: Packages that depend on nothing themselves but that other packages depend on. These leaf utilities are the classic npm supply-chain risk profile - small, rarely audited, and sitting underneath large parts of the tree.
+query: |-
+  MATCH p = (leaf:npm_Package)-[:npm_DependencyOf]->(:npm_Package)
+  WHERE leaf.dependency_count = 0
+  RETURN p
+  LIMIT 200
+revision: 1

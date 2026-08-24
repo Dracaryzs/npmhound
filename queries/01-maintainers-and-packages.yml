@@ -1,0 +1,12 @@
+name: npm - All maintainers and the packages they can publish
+guid: c0e4e04d-e21f-4a73-9325-9b35eaf719a6
+prebuilt: false
+platforms:
+- npm
+category: npm Supply Chain
+description: Overview of every collected npm maintainer account and the packages it holds publish rights over. Use this to confirm a successful ingest and to get a feel for the shape of the graph.
+query: |-
+  MATCH p = (:npm_Maintainer)-[:npm_CanPublishTo]->(:npm_Package)
+  RETURN p
+  LIMIT 100
+revision: 1

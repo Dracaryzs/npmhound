@@ -1,0 +1,5 @@
+{
+  "query": "MATCH p = (:GH_User)-[:npm_SameIdentityAs]->(:npm_Maintainer)\n          -[:npm_CanPublishTo]->(:npm_Package)\nRETURN p\nLIMIT 100",
+  "name": "npm - GitHub identity to npm publish rights (bridge)",
+  "description": "Chains a GitHub user through the heuristic identity bridge to the npm packages they can publish. Requires GitHub data collected via GitHound or openhound-github. NOTE: this bridge is unverified - see the npmHound README."
+}

@@ -1,0 +1,5 @@
+{
+  "query": "MATCH p = (:npm_Registry)-[:npm_Contains]->(:npm_Package)\nRETURN p\nLIMIT 200",
+  "name": "npm - Registry contents overview",
+  "description": "Every package collected into the graph, hanging off the registry root node. Useful as a first look after ingest and for confirming the size of your collection."
+}

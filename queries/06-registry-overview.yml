@@ -1,0 +1,12 @@
+name: npm - Registry contents overview
+guid: c2873b90-5996-4106-b941-2b6061e71a0c
+prebuilt: false
+platforms:
+- npm
+category: npm Supply Chain
+description: Every package collected into the graph, hanging off the registry root node. Useful as a first look after ingest and for confirming the size of your collection.
+query: |-
+  MATCH p = (:npm_Registry)-[:npm_Contains]->(:npm_Package)
+  RETURN p
+  LIMIT 200
+revision: 1

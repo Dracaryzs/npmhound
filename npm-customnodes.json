@@ -1,0 +1,25 @@
+{
+  "custom_types": {
+    "npm_Package": {
+      "icon": {
+        "type": "font-awesome",
+        "name": "box",
+        "color": "#CB3837"
+      }
+    },
+    "npm_Maintainer": {
+      "icon": {
+        "type": "font-awesome",
+        "name": "user",
+        "color": "#4A90D9"
+      }
+    },
+    "npm_Registry": {
+      "icon": {
+        "type": "font-awesome",
+        "name": "cubes",
+        "color": "#6E7681"
+      }
+    }
+  }
+}

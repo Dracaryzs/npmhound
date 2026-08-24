@@ -1,0 +1,14 @@
+name: npm - Single-package maintainers with deep reach
+guid: 59cccaa3-7e86-43d0-8f80-29632f8015dd
+prebuilt: false
+platforms:
+- npm
+category: npm Supply Chain
+description: Maintainer accounts holding publish rights over exactly one package, where that package has dependents two or more levels deep. Reach is not proportional to package count - these accounts are easy to overlook precisely because they look small.
+query: |-
+  MATCH p = (m:npm_Maintainer)-[:npm_CanPublishTo]->(:npm_Package)
+            -[:npm_DependencyOf*2..3]->(:npm_Package)
+  WHERE m.package_count = 1
+  RETURN p
+  LIMIT 200
+revision: 1

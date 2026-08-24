@@ -1,0 +1,5 @@
+{
+  "query": "MATCH p = (m:npm_Maintainer)-[:npm_CanPublishTo]->(:npm_Package)\n          -[:npm_DependencyOf*1..3]->(:npm_Package)\nWHERE m.displayname = \"mrmlnc\"\nRETURN p\nLIMIT 200",
+  "name": "npm - Blast radius of a single maintainer account",
+  "description": "Everything reachable if one npm maintainer account is compromised, traversing up to three levels of dependents. Replace the displayname value with a maintainer from your own graph. This is the core question npmHound exists to answer."
+}

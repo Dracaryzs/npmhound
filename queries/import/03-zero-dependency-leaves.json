@@ -1,0 +1,5 @@
+{
+  "query": "MATCH p = (leaf:npm_Package)-[:npm_DependencyOf]->(:npm_Package)\nWHERE leaf.dependency_count = 0\nRETURN p\nLIMIT 200",
+  "name": "npm - Zero-dependency packages with downstream dependents",
+  "description": "Packages that depend on nothing themselves but that other packages depend on. These leaf utilities are the classic npm supply-chain risk profile - small, rarely audited, and sitting underneath large parts of the tree."
+}
